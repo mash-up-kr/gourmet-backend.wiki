@@ -2,7 +2,8 @@
 
 ## Request
 - endpoint : POST /auth/register
-- body 
+- body
+
 | Key | Type | Essential | Info |
 |-----|-----|-----|-----|
 | username | string | true | username. 겹치지 않는 값 |
@@ -18,6 +19,7 @@ ex)
 
 ## Response
 ### Success
+
 | Key | Type | Info |
 |-----|-----|-----|
 | accessToken | string | 인증 토큰 |
