@@ -5,7 +5,6 @@
     "totalCount": 120,
     "cursor": 1,
     "data": [
-        {
             {
                 "id": 123,
                 "stamp":"LIKE",
@@ -37,7 +36,6 @@
                 ]
             
             }
-        }
     ]
 }
 ```
