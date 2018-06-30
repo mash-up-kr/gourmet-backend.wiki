@@ -23,7 +23,7 @@
 ```json
 {
     "id": 123,
-    "stamp: "LIKE",
+    "stamp":"LIKE",
     "author": {
         "id": 1,
         "username": "daekyu",
