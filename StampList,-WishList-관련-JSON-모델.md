@@ -38,6 +38,7 @@
 }
 ```
 ## Wish List
+```json
 {
     "count": 50,
     "totalCount": 120,
@@ -48,7 +49,9 @@
             "name": "목살구이",
             "price": 19000,
             "registeredTime": "2018-06-30T23:16:23",
-            "taste": ["SPICY", "BITTER", "SWEETY", "SALTY"]
+            "taste": ["SPICY", "BITTER", "SWEETY", "SALTY"],
+            "wishedAt": "2018-07-01T11:22:33"
         }
     ]
 }
+```
