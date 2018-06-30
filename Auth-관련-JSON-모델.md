@@ -14,6 +14,12 @@
     "password":"1234"
 }
 ```
+## RefreshTokenCommand
+```json
+{
+    "refreshToken":"sedfsdfsdf",
+}
+```
 
 # Response
 
@@ -21,6 +27,7 @@
 ```json
 {
     "accessToken":"sdfsdfsdf",
-    "expiresIn":123123123123
+    "expiresIn":123123123123,
+    "refreshToken":"sdfsdfsdsdf"
 }
 ```
