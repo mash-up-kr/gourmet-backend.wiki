@@ -1,6 +1,13 @@
 # Request
 
-## SignCommand
+## SignInCommand
+```json
+{
+    "username":"daekyu",
+    "password":"1234"
+}
+```
+## SignUpCommand
 ```json
 {
     "username":"daekyu",
