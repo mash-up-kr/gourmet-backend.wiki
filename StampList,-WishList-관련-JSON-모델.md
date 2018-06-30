@@ -30,7 +30,7 @@
                 "name": "목살구이",
                 "price": 19000,
                 "registeredTime": "2018-06-30T23:16:23",
-                "taste": ["SPICY", "BITTER", "SWEETY", "SALTY"]
+                "taste": ["SPICY", "BITTER", "SWEETY", "SALTY"],
                 "isWished": true
             }      
         }
