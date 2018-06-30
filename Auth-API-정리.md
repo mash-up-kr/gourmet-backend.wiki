@@ -167,6 +167,6 @@ ex)
 ## Fail 이 될 수 있는 경우
 ###  400 : BAD_REQUEST
 - Essential 한 parameter 가 없을 경우
-### 401 : Unuthorized
+### 401 : Unauthorized
 - refreshToken 이 적절하지 않을 때
 ### 500 : INTERNAL SERVER ERROR
