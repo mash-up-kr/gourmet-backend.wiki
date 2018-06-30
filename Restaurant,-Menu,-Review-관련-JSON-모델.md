@@ -50,8 +50,8 @@
         "registeredTime": "2018-06-30T23:16:23",
         "isWished": false,
         "wishedAt": "2018-06-30T11:22:33",
-        "taste": ["SPICY", "BITTER", "SWEETY", "SALTY"]
     },
-
+    "menuTaste": ["SPICY", "BITTER", "SWEETY", "SALTY"],
+    "menuImages":["https://www.naver.com/picture", "https://www.naver.com/picture"]
 }
 ```
