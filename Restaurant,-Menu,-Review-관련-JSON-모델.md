@@ -23,7 +23,7 @@
 ```json
 {
     "id": 123,
-    "stamp: "LIKE", 
+    "stamp: "LIKE",
     "author": {
         "id": 1,
         "username": "daekyu",
@@ -37,7 +37,7 @@
     "restaurant": {
         "id": 123,
         "name": "새마을식당",
-        "latitude": 127.234234234,
+        "latitude": 127.23423,
         "longitude": 31.234234234,
         "registeredTime": "2018-06-30T23:16:23"
     },
