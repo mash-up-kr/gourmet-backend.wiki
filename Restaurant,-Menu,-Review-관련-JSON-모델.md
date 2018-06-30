@@ -43,7 +43,7 @@
         "longitude": 31.234234234,
         "registeredTime": "2018-06-30T23:16:23"
     },
-    "menus": {
+    "menu": {
         "id": 3,
         "name": "목살구이",
         "price": 19000,
