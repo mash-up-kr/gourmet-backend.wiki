@@ -23,16 +23,16 @@
 ```json
 {
     "id": 123,
-    "stamp: "LIKE", // LIKE, DISLIKE
+    "stamp: "LIKE", 
     "author": {
         "id": 1,
         "username": "daekyu",
         "introduce": "나는 행복합니다.",
         "profileImage": "profileImageLink",
         "stampCount": 1800,
-        "followingCount": 1000, // 이 유저가 following 하고 있는 수
-        "followerCount": 123, // 이 유저를 following 하고 있는 수
-        "isFollowing":true, // 내가 이 유저를 following 하고 있는지
+        "followingCount": 1000, 
+        "followerCount": 123, 
+        "isFollowing":true, 
     },
     "restaurant": {
         "id": 123,
