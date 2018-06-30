@@ -30,9 +30,10 @@
                 "name": "목살구이",
                 "price": 19000,
                 "registeredTime": "2018-06-30T23:16:23",
-                "taste": ["SPICY", "BITTER", "SWEETY", "SALTY"],
                 "isWished": true
-            }      
+            },
+           "menuTaste": ["SPICY", "BITTER", "SWEETY", "SALTY"],
+           "menuImages":["https://www.naver.com/picture", "https://www.naver.com/picture"]
         }
     ]
 }
@@ -49,7 +50,6 @@
             "name": "목살구이",
             "price": 19000,
             "registeredTime": "2018-06-30T23:16:23",
-            "taste": ["SPICY", "BITTER", "SWEETY", "SALTY"],
             "wishedAt": "2018-07-01T11:22:33"
         }
     ]
