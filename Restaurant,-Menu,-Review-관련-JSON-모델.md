@@ -15,6 +15,8 @@
     "id": 3,
     "name": "목살구이",
     "price": 19000,
+    "isWished": false,
+    "wishedAt": "2018-06-30T11:22:33",
     "registeredTime": "2018-06-30T23:16:23"
 }
 ```
