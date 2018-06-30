@@ -3,6 +3,7 @@
 |----------|----------|
 | `POST` | /auth/register |
 | `POST` | /auth/login |
+| `POST` | /auth/refresh |
 
 ### User
 | Method | endpoint  |
