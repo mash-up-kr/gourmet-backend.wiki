@@ -1,7 +1,7 @@
 # Get Me
 
 ## Request
-- endpoint : GET /me
+- endpoint : GET /api/me
 - Header
 
 |  Key | Value |
@@ -62,14 +62,15 @@ ex)
 # Update Me
 
 ## Request
-- endpoint : PUT /me
-- Header
+### endpoint : PUT /api/me
+### Header
 
 |  Key | Value |
 |------|------|
+| Content-Type | application/json |
 | Authorization | Bearer {accessToken} |
 
-- Body
+### Body
 
 | Key | Type | Essential | Info |
 |------|------|------|------|
