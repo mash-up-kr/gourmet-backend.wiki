@@ -1,8 +1,8 @@
 # Get Me
 
 ## Request
-- endpoint : GET /api/me
-- Header
+### endpoint : GET /api/me
+### Header
 
 |  Key | Value |
 |------|------|
