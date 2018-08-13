@@ -1,33 +1,33 @@
 ### Auth
 | Method | endpoint |
 |----------|----------|
-| `POST` | /auth/register |
-| `POST` | /auth/login |
-| `POST` | /auth/refresh |
+| `POST` | /api/auth/register |
+| `POST` | /api/oauth/token |
+
 
 ### User
 | Method | endpoint  |
 |----------|:-------------|
-| `GET` | /user/{userId} |
-| `POST` | /user/{userId}/follow |
-| `DELETE` | /user/{userId}/follow |
-| `GET` | /user/{userId}/stamps?count={count}&cursor={curosr} |
+| `GET` | /api/user/{userId} |
+| `POST` | /api/user/{userId}/follow |
+| `DELETE` | /api/user/{userId}/follow |
+| `GET` | /api/user/{userId}/stamps?count={count}&cursor={curosr} |
 
 ### Me
 | Method | endpoint |
 |----------|:-------------|
-| `GET` | /me |
-| `PUT` | /me | 
-| `GET` | /me/stamps?count={count}&cursor={curosr} |
-| `GET` | /me/wishlist?count={count}&cursor={curosr} |
-| `DELETE` | /me/wishlist/{wishId} |
+| `GET` | /api/me |
+| `PUT` | /api/me | 
+| `GET` | /api/me/stamps?count={count}&cursor={curosr} |
+| `GET` | /api/me/wishlist?count={count}&cursor={curosr} |
+| `DELETE` | /api/me/wishlist/{wishId} |
 
 
 ### Review
 | Method | endpoint |
 |----------|:-------------|
-| `GET` | /review/{reviewId} |
-| `POST` | /review/wish | 
+| `GET` | /api/review/{reviewId} |
+| `POST` | /api/review/wish | 
 
 
   
