@@ -1,7 +1,7 @@
 # Register
 
 ## Request
-### endpoint : POST /api/auth/register
+### POST /api/auth/register
 ### Header
 
 | Key | Value |
@@ -52,7 +52,7 @@ ex)
 # Login
 
 ## Request
-### endpoint : POST /api/oauth/token
+### POST /api/oauth/token
 ### Header
 | Key | Value |
 |-----|-----|
