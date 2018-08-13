@@ -1,8 +1,14 @@
 # Register
 
 ## Request
-- endpoint : POST /auth/register
-- body
+### endpoint : POST /api/auth/register
+### Header
+
+| Key | Value |
+|-----|-----|
+| Content-Type | application/json |
+
+### Body
 
 | Key | Type | Essential | Info |
 |-----|-----|-----|-----|
@@ -18,22 +24,9 @@ ex)
 ```
 
 ## Response
-### Success
+### Success: 201 (Created)
 
-| Key | Type | Info |
-|-----|-----|-----|
-| accessToken | string | 인증 토큰 |
-| refreshToken | string | 인증 토큰 재발급 용  |
-| expiresIn | long | 인증 토큰 유효기간 |
 
-ex) 
-```json
-{
-    "accessToken": "sdfsdfsdf",
-    "refreshToken": "sdfsdsdf",
-    "expiresIn":123123123123
-}
-```
 
 ### Fail
 | Key | Type | Info |
@@ -59,37 +52,36 @@ ex)
 # Login
 
 ## Request
-- endpoint : POST /auth/login
-- body
+### endpoint : POST /api/oauth/token
+### Header
+| Key | Value |
+|-----|-----|
+| Authorization | Basic {} |
 
-| Key | Type | Essential | Info |
-|-----|-----|-----|-----|
-| username | string | true | username. 겹치지 않는 값 |
-| password | string | true | password |
+### Body (Form Parameter)
 
-ex)
-```json
-{
-    "username":"daekyu",
-    "password":"1234"
-}
-```
+| Key | Value |
+|-----|-----|
+| grant_type | password |
+| username | {username} |
+| password | {password} |
+
 
 ## Response
 ### Success
 
 | Key | Type | Info |
 |-----|-----|-----|
-| accessToken | string | 인증 토큰 |
-| refreshToken | string | 인증 토큰 재발급 용  |
-| expiresIn | long | 인증 토큰 유효기간 |
+| access_token | string | 인증 토큰 |
+| refresh_token | string | 인증 토큰 재발급 용  |
+| expires | long | 인증 토큰 유효기간. {expires} 초 뒤에 만료됨 |
 
 ex) 
 ```json
 {
-    "accessToken": "sdfsdfsdf",
-    "refreshToken": "sdfsdsdf",
-    "expiresIn":123123123123
+    "access_token": "sdfsdfsdf",
+    "refresh_token": "sdfsdsdf",
+    "expires": 5000
 }
 ```
 
@@ -112,61 +104,4 @@ ex)
 - Essential 한 parameter 가 없을 경우
 ###  404 : NOT_FOUND
 - username 이나 password 가 매치되지 않을 경우 
-### 500 : INTERNAL SERVER ERROR
-
-
-# Refresh Token
-
-## Request
-- endpoint : POST /auth/refresh
-- body
-
-| Key | Type | Essential | Info |
-|-----|-----|-----|-----|
-| refreshToken | string | true | refreshToken |
-
-ex)
-```json
-{
-    "refreshToken":"aasdfasdfsadf",
-}
-```
-
-## Response
-### Success
-
-| Key | Type | Info |
-|-----|-----|-----|
-| accessToken | string | 인증 토큰 |
-| refreshToken | string | 인증 토큰 재발급 용  |
-| expiresIn | long | 인증 토큰 유효기간 |
-
-ex) 
-```json
-{
-    "accessToken": "sdfsdfsdf",
-    "refreshToken": "sdfsdsdf",
-    "expiresIn":123123123123
-}
-```
-
-### Fail
-| Key | Type | Info |
-|-----|-----|-----|
-| code | int | 상태 코드 |
-| message | string | 에러 메시지 |
-
-ex)
-```json
-{
-    "code": 401,
-    "message": "Unauthorized"
-}
-```
-
-## Fail 이 될 수 있는 경우
-###  400 : BAD_REQUEST
-- Essential 한 parameter 가 없을 경우
-### 401 : Unauthorized
-- refreshToken 이 적절하지 않을 때
 ### 500 : INTERNAL SERVER ERROR
