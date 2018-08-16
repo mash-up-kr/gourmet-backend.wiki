@@ -56,7 +56,7 @@ ex)
 ### Header
 | Key | Value |
 |-----|-----|
-| Authorization | Basic {} |
+| Authorization | Basic Z291cm1ldC1jbGllbnQ6c2VjcmV0 |
 
 ### Body (Form Parameter)
 
