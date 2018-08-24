@@ -32,7 +32,7 @@
 | Method | endpoint |
 |----------|:-------------|
 | `GET` | /api/review/{reviewId} |
-| `POST` | /api/review/wish | 
+| `POST` | /api/review/{reviewId}/wish | 
 
 
   
