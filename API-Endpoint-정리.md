@@ -1,7 +1,7 @@
 ### BASE URL
-- http://175.158.15.189:8080
+- http://220.230.121.118:8080
 (언제든지 바뀔 수 있음)
-- swagger 문서 : http://175.158.15.189:8080/api/swagger-ui.html 
+- swagger 문서 : http://220.230.121.118:8080/api/swagger-ui.html 
 
 ### Auth
 | Method | endpoint |
